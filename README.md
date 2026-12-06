@@ -18,7 +18,7 @@ I also create **[Codenta](https://www.youtube.com/@codentaforlearn)**, a YouTube
 
 ## 🛠️ Tech stack
 
-**Languages:** Java · TypeScript · JavaScript · Python · SQL
+**Languages:** Java · Kotlin · TypeScript · JavaScript · Python · SQL
 **Back end:** Spring Boot · Node.js · NestJS · Express · REST APIs · Webhooks
 **Messaging & data:** Apache Kafka · RabbitMQ · Redis · MongoDB · MySQL
 **DevOps & cloud:** Docker · AWS (EC2, S3) · GitHub Actions · CircleCI · Linux
@@ -29,5 +29,6 @@ I also create **[Codenta](https://www.youtube.com/@codentaforlearn)**, a YouTube
 | Project | What it is |
 |---|---|
 | [java-notification-platform](https://github.com/khaledX5/java-notification-platform) | Java 21 + Spring Boot event-driven notification platform: two microservices over Apache Kafka with a transactional outbox, idempotent requests, retry topics with a dead-letter topic and Redis rate limiting, covered by Testcontainers integration and end-to-end tests in CI. |
+| [kotlin-domino-score-tracker](https://github.com/khaledX5/kotlin-domino-score-tracker) | Android app for Google Play (Kotlin, Jetpack Compose, Room, Hilt, clean architecture): an offline score tracker for real domino tables with live KING / KOOZ ranking, every tap saved so a killed app resumes the exact game, history and statistics per player count, Arabic and English, covered by unit and Robolectric UI tests in CI. |
 | [vo-take-cleaner](https://github.com/khaledX5/vo-take-cleaner) | TypeScript CLI that turns a messy voice-over recording into a clean edit: finds retakes and long pauses from a Whisper transcript and outputs a ready ffmpeg command. |
 | [typescript-subscription-billing-engine](https://github.com/khaledX5/typescript-subscription-billing-engine) | NestJS + TypeScript subscription & billing backend: lifecycle state machine, idempotent renewals and invoices, with unit and HTTP integration tests in CI. |
